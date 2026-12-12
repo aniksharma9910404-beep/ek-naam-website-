@@ -2,7 +2,7 @@ export const BRAND_CONFIG = {
   brandName: 'EK NAAM',
   tagline: 'Sacred Indian Incense & Artisanal Dhoop',
   // Replace with your active WhatsApp number including country code (e.g., 919876543210)
-  defaultWhatsAppNumber: '91XXXXXXXXXX',
+  defaultWhatsAppNumber: '916398669467',
   contactEmailPlaceholder: '[concierge@eknaam-atelier.example]',
   studioLocationPlaceholder: '[Atelier & Dhoop Manufacturing Studio, India — Editable Address]',
   hoursPlaceholder: '[Mon – Sat · 10:00 AM – 7:00 PM IST]',
